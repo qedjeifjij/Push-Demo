@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-void printGrade()
+void printStatus()
 {
-	cout << "Grade: Excellent" << endl;
+    cout << "Status: Passed" << endl;
 }
